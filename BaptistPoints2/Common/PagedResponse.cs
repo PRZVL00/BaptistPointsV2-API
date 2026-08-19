@@ -1,4 +1,4 @@
-﻿namespace BaptistPoints2.DTOs.Common
+﻿namespace BaptistPoints2.Common
 {
     public class PagedResponse<T>
     {

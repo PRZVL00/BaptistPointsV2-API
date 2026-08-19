@@ -1,6 +1,6 @@
-﻿namespace BaptistPoints2.DTOs.Common
+﻿namespace BaptistPoints2.Common
 {
-    public class PageRequest
+    public class PagedRequest
     {
         private int _pageSize = 10;
         private int _page = 1;
