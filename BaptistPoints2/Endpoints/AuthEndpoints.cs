@@ -126,7 +126,7 @@ namespace BaptistPoints2.Endpoints
                 {
                     message = $"Password for '{request.Username}' has been reset to default. They will be required to change it on next login."
                 }));
-            }).RequireAuthorization();
+            }).RequireAuthorization(policy => policy.RequireRole("Admin", "SuperAdmin"));
         }
 
 
